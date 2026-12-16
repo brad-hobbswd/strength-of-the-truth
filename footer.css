@@ -106,3 +106,18 @@
       .copyright{flex-direction:column;gap:3px}
     }
   
+/* Four-column editorial footer matching the Sodom and Gomorrah reference */
+.editorial-book-footer{width:100%;margin:0;padding:40px 28px 18px;background:#171512;color:#f1e7d7;border-top:3px solid var(--gold,#d0a96e);font-family:Arial,Helvetica,sans-serif;text-align:left;box-sizing:border-box}
+.editorial-book-footer *{box-sizing:border-box}
+.editorial-book-footer .ebf-grid{width:min(100%,1280px);margin:0 auto;display:grid;grid-template-columns:1.2fr .8fr 1.15fr .8fr;gap:34px;align-items:start}
+.editorial-book-footer .ebf-brand-title{display:block;color:#f1e7d7;font:700 30px/1.15 Georgia,serif;text-decoration:none}
+.editorial-book-footer .ebf-tag{margin:15px 0;color:#e0d4c2;font:16px/1.6 Georgia,serif}
+.editorial-book-footer h3{margin:4px 0 12px;color:var(--gold,#d0a96e);font:700 11px/1.4 Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase}
+.editorial-book-footer .ebf-column{display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+.editorial-book-footer a{color:#e4ddd3;font:14px/1.4 Arial,sans-serif;text-decoration:none}
+.editorial-book-footer a:hover{color:var(--gold-bright,#e5c58f)}
+.editorial-book-footer .ebf-chapters{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}
+.editorial-book-footer .ebf-chapters h3{grid-column:1/-1}
+.editorial-book-footer .ebf-bottom{grid-column:1/-1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 20px;margin-top:5px;padding-top:16px;border-top:1px solid rgba(208,169,110,.38);color:#b9b0a4;font:12px/1.5 Arial,sans-serif}
+@media(max-width:980px){.editorial-book-footer .ebf-grid{grid-template-columns:1fr 1fr;gap:28px}.editorial-book-footer .ebf-brand,.editorial-book-footer .ebf-bottom{grid-column:1/-1}}
+@media(max-width:560px){.editorial-book-footer{padding:30px 20px 16px}.editorial-book-footer .ebf-grid{grid-template-columns:1fr;gap:23px}.editorial-book-footer .ebf-brand,.editorial-book-footer .ebf-bottom{grid-column:auto}.editorial-book-footer .ebf-brand-title{font-size:27px}.editorial-book-footer .ebf-chapters{grid-template-columns:1fr 1fr}.editorial-book-footer .ebf-bottom{flex-direction:column}}
